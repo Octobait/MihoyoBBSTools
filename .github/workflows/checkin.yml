@@ -3,7 +3,7 @@ name: Checkin
 on:
   workflow_dispatch:
   schedule:
-    - cron: '0 04 * * *' # 6:00 (GMT+8)
+    - cron: '30 07 * * *' # 6:00 (GMT+8)
 
 permissions:
   contents: read
